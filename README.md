@@ -43,7 +43,7 @@ The system includes **secure login authentication**, ensuring that only authoriz
    git clone https://github.com/your-username/employee-management-system.git
 
 2. Import Database into MySQL
- ```bash
+ sql
    CREATE DATABASE ems;
    USE ems;
 
