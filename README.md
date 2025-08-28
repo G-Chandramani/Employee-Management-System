@@ -45,11 +45,11 @@ The system includes **secure login authentication**, ensuring that only authoriz
    CREATE DATABASE ems;
    USE ems;
 3. **Tables Needed**
-   - users
+   + users
         - name
         - username
         - password
-   - employee
+   + employee
         -  emp_id
         -  emp_name
         -  emp_dept
@@ -71,16 +71,13 @@ Go to your DB connection code and update credentials as per your MySQL setup:
 
 ---
 📌 Future Enhancements
-Role-based access (Admin/User)
+- Role-based access (Admin/User)
 
-Export employee data to Excel/PDF
+- Export employee data to Excel/PDF
 
-Improved UI/UX with modern components
+- Improved UI/UX with modern components
 
 ✨ Author
 Chandramani Gajbhare
-
-yaml
-Copy code
 
 ---
