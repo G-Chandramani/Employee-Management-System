@@ -40,35 +40,28 @@ The system includes **secure login authentication**, ensuring that only authoriz
 1. **Clone the repository**  
    ```bash
    git clone https://github.com/your-username/employee-management-system.git
-Import Database into MySQL
+2. **Import Database into MySQL
+   ```sql
+   CREATE DATABASE ems;
+   USE ems;
+3. **Tables Needed
+   users
+   employee
 
-sql
-Copy code
-CREATE DATABASE ems;
-USE ems;
-Tables Needed
-
-users
-
-employee
-
-Update DB Connection in Java Code
+4. **Update DB Connection in Java Code
 Go to your DB connection code and update credentials as per your MySQL setup:
+   ```java
+   Connection con = DriverManager.getConnection(
+       "jdbc:mysql://localhost:3306/ems", "root", "your_password");
 
-java
-Copy code
-Connection con = DriverManager.getConnection(
-    "jdbc:mysql://localhost:3306/ems", "root", "your_password");
-Compile the Project
+5. **Compile the Project
+   ```bash
+   javac -cp .;mysql-connector-java.jar ui/HomePage.java
 
-bash
-Copy code
-javac -cp .;mysql-connector-java.jar ui/HomePage.java
-Run the Project
-
-bash
-Copy code
-java -cp .;mysql-connector-java.jar ui/HomePage
+6. **Run the Project
+   ```bash
+   java -cp .;mysql-connector-java.jar ui/HomePage
+   
 📌 Future Enhancements
 Role-based access (Admin/User)
 
