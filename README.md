@@ -77,7 +77,7 @@ Go to your DB connection code and update credentials as per your MySQL setup:
 
 - Improved UI/UX with modern components
 
-✨ Author
+✨ Author  
 Chandramani Gajbhare
 
 ---
