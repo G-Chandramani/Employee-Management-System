@@ -1,44 +1,63 @@
-Employee Management System 🏢
+# Employee Management System 🏢  
 
-A Java Swing + MySQL based desktop application to manage employees efficiently.
-The system comes with secure login authentication, ensuring only authorized users can access the application.
+A **Java Swing + MySQL** based desktop application to manage employees efficiently.  
+The system includes **secure login authentication**, ensuring that only authorized users can access the system.  
 
-🚀 Features
+---
 
-User Authentication 🔐
+## 🚀 Features  
 
-Secure login system – no access without valid credentials.
+### 🔐 User Authentication  
+- Secure login system – no access without valid credentials.  
 
-Employee Management (CRUD Operations) 👨‍💼
+### 👨‍💼 Employee Management (CRUD Operations)  
+- Add new employees  
+- Update employee details  
+- Delete employees  
 
-Add new employees
+### 📋 View All Employees  
+- Display all employees in a clean, tabular format  
 
-Update employee details
+---
 
-Delete employees
+## 🛠 Tech Stack  
+- **Java (Swing)** – GUI development  
+- **JDBC** – Database connectivity  
+- **MySQL** – Backend database  
 
-View All Employees 📋
+---
 
-Display all employees in a tabular format for easy management
+## 📸 Screenshots  
+<img width="1916" height="1011" alt="Screenshot 2025-08-28 140920" src="https://github.com/user-attachments/assets/cbde5b69-eed7-40e0-a137-b419307a111e" />
+<img width="1902" height="808" alt="Screenshot 2025-08-28 140942" src="https://github.com/user-attachments/assets/b159d503-19fa-4a89-b973-bbff31d8aed2" />
+<img width="1893" height="974" alt="Screenshot 2025-08-28 141014" src="https://github.com/user-attachments/assets/231b4b41-bb8e-474d-888c-0452059daed4" />
+<img width="1904" height="987" alt="Screenshot 2025-08-28 141032" src="https://github.com/user-attachments/assets/e6ec615c-a75f-4c4c-9a17-3358c536c785" />
 
-🛠 Tech Stack
 
-Java (Swing) – GUI development
+---
 
-JDBC – Database connectivity
+## ⚙️ How to Run  
 
-MySQL – Backend database
+Step 1 - Clone the repository  
+   ```bash
+   git clone https://github.com/your-username/employee-management-system.git
+   
+Step 2 – Import Database into MySQL
+CREATE DATABASE ems;
+USE ems;
 
-📸 Screenshots (Optional)
+Step 3 - Tables Needed are users and employee 
 
-Add screenshots of your UI here for better presentation.
+Step 4 – Update DB Connection in Java Code
 
-⚙️ How to Run
+Go to your DB connection code and update credentials as per your MySQL setup:
 
-Clone the repository
+Connection con = DriverManager.getConnection(
+    "jdbc:mysql://localhost:3306/ems", "root", "your_password");
 
-Import database (employees.sql) into MySQL
+Step 5 – Compile and Run the Project
+# Compile
+javac -cp .;mysql-connector-java.jar ui/HomePage.java
 
-Update DB connection credentials in code
-
-Run the project with javac or from your IDE
+# Run
+java -cp .;mysql-connector-java.jar ui.HomePage
