@@ -51,7 +51,7 @@ The system includes **secure login authentication**, ensuring that only authoriz
 
 5. Update DB Connection in Java Code
 Go to your DB connection code and update credentials as per your MySQL setup:
-**Java
+```Java
    Connection con = DriverManager.getConnection(
        "jdbc:mysql://localhost:3306/ems", "root", "your_password");
 
