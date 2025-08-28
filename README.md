@@ -43,25 +43,28 @@ The system includes **secure login authentication**, ensuring that only authoriz
    git clone https://github.com/your-username/employee-management-system.git
 
 2. Import Database into MySQL
-```sql
-   CREATE DATABASE ems;
-   USE ems;
+CREATE DATABASE ems;
+USE ems;
 
-4. Tables Needed are users and employee
+
+4. Tables Needed
+
+   users
+
+   employee
 
 5. Update DB Connection in Java Code
 Go to your DB connection code and update credentials as per your MySQL setup:
-```Java
-   Connection con = DriverManager.getConnection(
-       "jdbc:mysql://localhost:3306/ems", "root", "your_password");
+Connection con = DriverManager.getConnection(
+    "jdbc:mysql://localhost:3306/ems", "root", "your_password");
+
 
 6. Compile and Run the Project
-```bash
-   javac -cp .;mysql-connector-java.jar ui/HomePage.java
+javac -cp .;mysql-connector-java.jar ui/HomePage.java
 
-7. Run:
-```bash
-   java -cp .;mysql-connector-java.jar ui/HomePage
+7. Run Project:
+java -cp .;mysql-connector-java.jar ui/HomePage
+
 
 ---
 
