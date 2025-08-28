@@ -45,8 +45,15 @@ The system includes **secure login authentication**, ensuring that only authoriz
    CREATE DATABASE ems;
    USE ems;
 3. **Tables Needed**
-   users
-   employee
+   - users
+        - name
+        - username
+        - password
+   - employee
+        -  emp_id
+        -  emp_name
+        -  emp_dept
+        -  salary 
 
 4. **Update DB Connection in Java Code**
 Go to your DB connection code and update credentials as per your MySQL setup:
